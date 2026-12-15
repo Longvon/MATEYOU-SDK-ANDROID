@@ -1,0 +1,35 @@
+V19 Ring SDK - Android Channel Delivery
+================================================
+Delivery date   : 2026-12-15
+SDK version     : 0.5.5
+Package type    : AAR binary + bilingual docs (zh-CN / en)
+
+Component hashes
+----------------
+aar/v19-ring-sdk-0.5.5.aar
+  SHA256 : 0e9f70c9a59f376ecb55eb0e6861c7d47d721aab77ee0da409c968079085200a
+  size   : 149871 bytes
+
+Verification
+------------
+- SDK gate: 18/18 PASS (Harmony HAR build verified separately via DevEco assembleHar)
+- SDK tests: PASS (protocol / session / cloud / full-chain)
+- Bilingual docs: zh-CN and en 1:1 (11 files each); 0 broken relative links
+- Credential scan: no real accessKey / accessSecret in package
+
+Included
+--------
+- SDK binary + single-file checksum
+- Config templates (ring-config.json, ring-api-config.json)
+- Minimal integration example
+- docs-external zh-CN/ + en/ (11 files per language)
+- README.zh-CN.md / README.md / MANIFEST.txt / SHA256SUMS.txt
+
+Excluded deliberately
+---------------------
+- SDK implementation source
+- config/ring-channel.local.json (channel credentials)
+- signing material / private cloud credentials
+- iOS / other-platform deliverables
+
+Verify with: sha256sum -c SHA256SUMS.txt
