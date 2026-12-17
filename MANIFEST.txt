@@ -1,0 +1,42 @@
+V19 Ring SDK - Android Channel Delivery
+================================================
+Delivery date   : 2026-12-17
+SDK version     : 0.5.8
+Package type    : AAR binary + bilingual docs (zh-CN / en)
+
+Component hashes
+----------------
+aar/v19-ring-sdk-0.5.8.aar
+  SHA256 : 2160903cd2bff0c354eb5d1975b251f1455667c1da6f03d5a605ba705a353e71
+  size   : 150201 bytes
+
+0.5.8 release note
+------------------
+- Android native AAR rebuilt from repo core source; Kotlin unchanged from 0.5.7/0.5.6
+  (AAR bytes identical, 2160903c...). Battery query works during OSA measurement.
+- Harmony bytecode HAR rebuilt to 0.5.8 via DevEco assembleHar; iOS XCFramework to be
+  packed on Mac from dist/ios-build-kit-0.5.8/. Functionality unchanged from 0.5.7.
+
+Verification
+------------
+- SDK gate: 19/19 PASS (Harmony HAR build verified separately via DevEco assembleHar)
+- SDK tests: PASS (protocol / session / cloud / full-chain / osa-bug 15/15)
+- Bilingual docs: zh-CN and en 1:1 (11 files each); 0 broken relative links
+- Credential scan: no real accessKey / accessSecret in package
+
+Included
+--------
+- SDK binary + single-file checksum
+- Config templates (ring-config.json, ring-api-config.json)
+- Minimal integration example
+- docs-external zh-CN/ + en/ (11 files per language)
+- README.zh-CN.md / README.md / MANIFEST.txt / SHA256SUMS.txt
+
+Excluded deliberately
+---------------------
+- SDK implementation source
+- config/ring-channel.local.json (channel credentials)
+- signing material / private cloud credentials
+- iOS / other-platform deliverables
+
+Verify with: sha256sum -c SHA256SUMS.txt
